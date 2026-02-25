@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CiteSite</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="hero">
+        <p class="kicker">Citation du jour</p>
+        <h1>Un mot pour avancer</h1>
+        <p class="subtitle">Clique pour découvrir une pensée inspirante.</p>
+      </header>
+
+      <section class="card" aria-live="polite">
+        <p id="quote" class="quote">Chargement...</p>
+        <p id="author" class="author"></p>
+        <div class="actions">
+          <button id="today" class="btn" type="button">Citation du jour</button>
+          <button id="next" class="btn ghost" type="button">Nouvelle citation</button>
+          <button id="delete" class="btn danger" type="button">Supprimer</button>
+        </div>
+        <p id="status" class="status" role="status"></p>
+      </section>
+
+      <section class="card">
+        <h2>Ajouter une citation</h2>
+        <form id="addForm" class="form">
+          <label>
+            Citation
+            <textarea id="text" rows="3" required></textarea>
+          </label>
+          <label>
+            Auteur (optionnel)
+            <input id="authorInput" type="text" />
+          </label>
+          <button class="btn" type="submit">Enregistrer</button>
+          <p id="formStatus" class="status" role="status"></p>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>Historique récent</h2>
+        <ul id="history" class="history"></ul>
+      </section>
+
+      <footer class="footer">
+        <span> ©2026 WorldifyAI, Tous Droits Réservés</span>
+      </footer>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
